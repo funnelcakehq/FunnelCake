@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "https://www.funnelcake.in/*"
+  to = "https://funnelcake.in/:splat"
+  status = 301
+  force = true
